@@ -76,7 +76,7 @@ namespace grpc_labview
     {
     public:
         LabVIEWgRPCServer();
-        int Run(std::string address, std::string serverCertificatePath, std::string serverKeyPath, std::string clientCertificatePath);
+        int Run(std::string address, std::string serverCert, std::string serverKey, std::string allTrustedClientsCert);
         int ListeningPort();
         void StopServer();
         void RegisterEvent(std::string eventName, LVUserEventRef reference, std::string requestMessageName, std::string responseMessageName);
@@ -98,11 +98,11 @@ namespace grpc_labview
         int _listeningPort;
 
     private:
-        void RunServer(std::string address, std::string serverCertificatePath, std::string serverKeyPath, std::string clientCertificatePath, ServerStartEventData* serverStarted);
+        void RunServer(std::string address, std::string serverCert, std::string serverKey, std::string allTrustedClientCerts, ServerStartEventData* serverStarted);
         void HandleRpcs();
 
     private:
-        static void StaticRunServer(LabVIEWgRPCServer* server, std::string address, std::string serverCertificatePath, std::string serverKeyPath, std::string clientCertificatePath, ServerStartEventData* serverStarted);
+        static void StaticRunServer(LabVIEWgRPCServer* server, std::string address, std::string serverCert, std::string serverKey, std::string allTrustedClientsCert, ServerStartEventData* serverStarted);
     };
 
     //---------------------------------------------------------------------
