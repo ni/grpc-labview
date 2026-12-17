@@ -666,6 +666,7 @@
         "char*",
         "char*",
         "char*",
+        "char*",
         "grpc_labview::gRPCid**"
       ]
     },
