@@ -666,6 +666,7 @@
         "char*",
         "char*",
         "char*",
+        "char*",
         "grpc_labview::gRPCid**"
       ]
     },
@@ -834,7 +835,7 @@
         "int8_t*"
       ]
     },
-	{
+    {
       "id": 86,
       "function_name": "IsFeatureEnabled",
       "return_type": "int32_t",
