@@ -842,18 +842,6 @@
         "const char*",
         "uint8_t*"
       ]
-    },
-    {
-      "id": 87,
-      "function_name": "LVStartServerWithClientCertificate",
-      "return_type": "int32_t",
-      "parameter_list": [
-        "char*",
-        "char*",
-        "char*",
-        "char*",
-        "grpc_labview::gRPCid**"
-      ]
     }
   ]
 }
