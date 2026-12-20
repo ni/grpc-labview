@@ -1,0 +1,95 @@
+{
+  "_warning": "Calibration required. Null values are intentionally unusable; do not connect hardware until every value is measured and reviewed.",
+  "sample_period_s": null,
+  "initial_common_torque_nm": null,
+  "initial_differential_torque_nm": null,
+  "initial_tolerance_nm": null,
+  "initial_timeout_s": null,
+  "external_hard_limit_nm": null,
+  "load_correction_min_nm": null,
+  "load_correction_max_nm": null,
+  "motor_1_sensor": {
+    "voltage_min_v": null,
+    "voltage_max_v": null,
+    "torque_min_nm": null,
+    "torque_max_nm": null,
+    "zero_offset_nm": null,
+    "filter_alpha": null,
+    "zero_monitor_when_idle": null,
+    "zero_drift_limit_nm": null
+  },
+  "motor_2_sensor": {
+    "voltage_min_v": null,
+    "voltage_max_v": null,
+    "torque_min_nm": null,
+    "torque_max_nm": null,
+    "zero_offset_nm": null,
+    "filter_alpha": null,
+    "zero_monitor_when_idle": null,
+    "zero_drift_limit_nm": null
+  },
+  "external_sensor": {
+    "voltage_min_v": null,
+    "voltage_max_v": null,
+    "torque_min_nm": null,
+    "torque_max_nm": null,
+    "zero_offset_nm": null,
+    "filter_alpha": null,
+    "zero_monitor_when_idle": null,
+    "zero_drift_limit_nm": null
+  },
+  "load_pid": {
+    "kp": null,
+    "ki": null,
+    "kd": null,
+    "integral_min": null,
+    "integral_max": null,
+    "derivative_alpha": null
+  },
+  "motors": {
+    "motor_1": {
+      "output_id": null,
+      "output_min_v": null,
+      "output_max_v": null,
+      "safe_output_v": null,
+      "output_bias_v": null,
+      "max_abs_torque_nm": null,
+      "pid": {
+        "kp": null,
+        "ki": null,
+        "kd": null,
+        "integral_min": null,
+        "integral_max": null,
+        "derivative_alpha": null
+      }
+    },
+    "motor_2": {
+      "output_id": null,
+      "output_min_v": null,
+      "output_max_v": null,
+      "safe_output_v": null,
+      "output_bias_v": null,
+      "max_abs_torque_nm": null,
+      "pid": {
+        "kp": null,
+        "ki": null,
+        "kd": null,
+        "integral_min": null,
+        "integral_max": null,
+        "derivative_alpha": null
+      }
+    }
+  },
+  "ramp_points": [
+    {
+      "time_s": 0.0,
+      "common_torque_nm": null,
+      "differential_torque_nm": null
+    },
+    {
+      "time_s": null,
+      "common_torque_nm": null,
+      "differential_torque_nm": null
+    }
+  ]
+}
